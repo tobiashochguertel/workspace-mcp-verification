@@ -1,0 +1,24 @@
+    • Modified: 2026-06-19T16:55:43.266Z
+    • Link: https://docs.google.com/document/
+    d/1H4qd7tDof8awL5G8_MNJZZuV9owfTArkDL1Njt0pWe8/edit?usp=drivesdk
+  9. Kannst Du mir die ganzen Erkenntnisse über die Abs...
+    • Modified: 2026-06-19T16:53:14.968Z
+    • Link: https://docs.google.com/document/
+    d/1NCLGH7Wx2DtPPXTNQJkqkcqZ1HN2EWs9a38ErqI5PvI/edit?usp=drivesdk
+  10. Man hat mir hinzu ein Gehalt von 37 000 Euro Brutt...
+    • Modified: 2026-06-19T16:46:08.732Z
+    • Link: https://docs.google.com/document/
+    d/1dfePv4AksN5OTELp5RF5D1zptyIljCrDjSVVCGtCAJk/edit?usp=drivesdk
+  11. Kopie von Codeium Extension Specification
+    • Modified: 2024-10-20T16:55:46.883Z
+    • Link: https://docs.google.com/document/
+    d/1JEeEwFn6mprzvTQBCWpAZSEx5INV_gTHYl0AQAJVSMM/edit?usp=drivesdk
+
+Total: 11 Google Docs found in your root folder.
+
+────────────────────────────────────────────────────── (bypass permissions on) ─
+❭ Ask Devin to build features, fix bugs, or work on your code
+────────────────────────────────────────────────────────────────────────────────
+SWE-1.6                                         Context: 25k / 200k tokens (12%)
+
+
